@@ -20,4 +20,6 @@ $ pacman -S --needed mingw-w64-x86_64-raylib \
 irm https://claude.ai/install.ps1 | iex
 ```
 
+# msys64 bin Path를 환경변수에 설정 필요
+<img width="299" height="48" alt="image" src="https://github.com/user-attachments/assets/5c3b8d3e-05de-4224-bbbd-9abcfa2d0254" />
 <img width="1086" height="1049" alt="image" src="https://github.com/user-attachments/assets/ba56f0b1-c247-44bd-9b1d-75d73fe220ed" />
