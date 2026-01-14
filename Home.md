@@ -10,3 +10,16 @@ gcc src/main.o src/game.o src/snake.o src/food.o src/renderer.o -o bin/snake.exe
 ```
 sudo apt-get install -y libgl1-mesa-dev libxrandr-dev libxi-dev libxcursor-dev libxinerama-dev
 ```
+
+
+```
+$ pacman -Syu
+
+$ pacman -S --needed mingw-w64-x86_64-raylib \
+                 mingw-w64-x86_64-gcc \
+                 mingw-w64-x86_64-cmake \
+                 mingw-w64-x86_64-make \
+                 mingw-w64-x86_64-pkg-config
+
+
+```
