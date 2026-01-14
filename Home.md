@@ -14,3 +14,7 @@ $ pacman -S --needed mingw-w64-x86_64-raylib \
 
 
 ```
+
+```
+irm https://claude.ai/install.ps1 | iex
+```
