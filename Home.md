@@ -40,12 +40,15 @@ _설치가 안될 경우 https://github.com/jhl-labs/snake-game/releases/downloa
   Windows에서 삭제
 
   PowerShell:
+```
   Remove-Item -Path "$env:USERPROFILE\.claude" -Recurse -Force
   Remove-Item -Path "$env:USERPROFILE\.claude.json" -Force
-
+```
   CMD:
+```
   rmdir /s /q "%USERPROFILE%\.claude"
   del "%USERPROFILE%\.claude.json"
+```
 
   재로그인
 
