@@ -22,7 +22,9 @@ irm https://claude.ai/install.ps1 | iex
 ```
 ## 위 명령으로 claude code 설치했을 경우 claude 커맨드 실행시키기 위해 환경 변수 설정 필요
 <img width="299" height="48" alt="image" src="https://github.com/user-attachments/assets/5c3b8d3e-05de-4224-bbbd-9abcfa2d0254" />
+
 <img width="517" height="495" alt="image" src="https://github.com/user-attachments/assets/c274efe5-c5e5-4368-9987-1059de9f9534" />
+
 <img width="791" height="613" alt="image" src="https://github.com/user-attachments/assets/da754913-7948-48eb-956a-454699446ea8" />
 
 
