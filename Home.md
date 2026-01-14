@@ -23,9 +23,9 @@ irm https://claude.ai/install.ps1 | iex
 _설치가 안될 경우 https://github.com/jhl-labs/snake-game/releases/download/v1.1.0/claude.exe 를 받아서 직접 실행_
 
 ### 위 커맨드 명령으로 claude code 설치했을 경우 claude 커맨드 실행시키기 위해 환경 변수 설정 필요
-### * <img width="299" height="48" alt="image" src="https://github.com/user-attachments/assets/5c3b8d3e-05de-4224-bbbd-9abcfa2d0254" />
-### * <img width="517" height="495" alt="image" src="https://github.com/user-attachments/assets/c274efe5-c5e5-4368-9987-1059de9f9534" />
-### * <img width="791" height="613" alt="image" src="https://github.com/user-attachments/assets/da754913-7948-48eb-956a-454699446ea8" />
+> <img width="299" height="48" alt="image" src="https://github.com/user-attachments/assets/5c3b8d3e-05de-4224-bbbd-9abcfa2d0254" />
+> <img width="517" height="495" alt="image" src="https://github.com/user-attachments/assets/c274efe5-c5e5-4368-9987-1059de9f9534" />
+> <img width="791" height="613" alt="image" src="https://github.com/user-attachments/assets/da754913-7948-48eb-956a-454699446ea8" />
 
 
 # msys64 bin Path를 환경변수에 설정 필요
