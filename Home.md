@@ -1,6 +1,5 @@
 
-
-
+# MSYS2 MINGW64 환경에서 필요 package 설치
 ```
 $ pacman -Syu
 
@@ -12,7 +11,8 @@ $ pacman -S --needed mingw-w64-x86_64-raylib \
                  git
 ```
 
-#[Git-SCM 설치](https://git-scm.com/)
+# Git SCM 환경 준비
+[설치 링크](https://git-scm.com/)
 
 # claude code 설치를 위해서는 아래 명령을 powershell 에서 실행 
 <img width="338" height="72" alt="image" src="https://github.com/user-attachments/assets/4fa0dba9-7699-4aa2-acd6-da679a67e594" />
