@@ -10,14 +10,12 @@ $ pacman -S --needed mingw-w64-x86_64-raylib \
                  mingw-w64-x86_64-make \
                  mingw-w64-x86_64-pkg-config \
                  git
-
-
-
 ```
 
-```
-% powershell 
 
+# claude code 설치를 위해서는 아래 명령을 powershell 에서 실행 
+<img width="338" height="72" alt="image" src="https://github.com/user-attachments/assets/4fa0dba9-7699-4aa2-acd6-da679a67e594" />
+```
 irm https://claude.ai/install.ps1 | iex
 ```
 
