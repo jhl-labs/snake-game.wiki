@@ -31,3 +31,26 @@ _설치가 안될 경우 https://github.com/jhl-labs/snake-game/releases/downloa
 # msys64 bin Path를 환경변수에 설정 필요
 <img width="299" height="48" alt="image" src="https://github.com/user-attachments/assets/5c3b8d3e-05de-4224-bbbd-9abcfa2d0254" />
 <img width="1086" height="1049" alt="image" src="https://github.com/user-attachments/assets/ba56f0b1-c247-44bd-9b1d-75d73fe220ed" />
+
+
+# Claude Code 로그인 정보 삭제 방법
+
+  Claude Code에는 명시적인 로그아웃 명령어가 없습니다. 저장된 인증 정보를 직접 삭제해야 합니다.
+
+  Windows에서 삭제
+
+  PowerShell:
+  Remove-Item -Path "$env:USERPROFILE\.claude" -Recurse -Force
+  Remove-Item -Path "$env:USERPROFILE\.claude.json" -Force
+
+  CMD:
+  rmdir /s /q "%USERPROFILE%\.claude"
+  del "%USERPROFILE%\.claude.json"
+
+  재로그인
+
+  삭제 후 claude 명령어를 실행하면 새로운 로그인 프로세스가 시작됩니다.
+
+  주의
+
+  이 작업은 저장된 모든 설정, 허용된 도구 규칙, MCP 서버 구성, 세션 기록이 삭제됩니다.
