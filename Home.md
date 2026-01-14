@@ -61,9 +61,9 @@ _설치가 안될 경우 https://github.com/jhl-labs/snake-game/releases/downloa
 
 # Cursor 로그아웃 방법
 
-설정 메뉴를 통한 로그아웃
-가장 일반적인 방법은 다음과 같습니다: 
-Cursor 애플리케이션을 엽니다.
-상단 메뉴에서 File (파일) > Preferences (환경 설정) > Settings (설정)으로 이동하거나, Ctrl + , (Windows/Linux) 또는 Cmd + , (Mac) 단축키를 눌러 설정을 엽니다.
-설정 페이지에서 General (일반) 탭을 선택합니다.
-General 페이지 하단으로 스크롤하여 Log Out (로그아웃) 버튼을 클릭합니다. 
+* 설정 메뉴를 통한 로그아웃
+* 가장 일반적인 방법은 다음과 같습니다: 
+* Cursor 애플리케이션을 엽니다.
+* 상단 메뉴에서 File (파일) > Preferences (환경 설정) > Settings (설정)으로 이동하거나, Ctrl + , (Windows/Linux) 또는 Cmd + , (Mac) 단축키를 눌러 설정을 엽니다.
+* 설정 페이지에서 General (일반) 탭을 선택합니다.
+* General 페이지 하단으로 스크롤하여 Log Out (로그아웃) 버튼을 클릭합니다. 
