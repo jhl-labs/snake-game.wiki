@@ -30,7 +30,7 @@ _설치가 안될 경우 https://github.com/jhl-labs/snake-game/releases/downloa
 
 # msys64 bin Path를 환경변수에 설정 필요
 <img width="299" height="48" alt="image" src="https://github.com/user-attachments/assets/5c3b8d3e-05de-4224-bbbd-9abcfa2d0254" />
-<img width="1086" height="1049" alt="image" src="https://github.com/user-attachments/assets/ba56f0b1-c247-44bd-9b1d-75d73fe220ed" />
+
 
 
 # Claude Code 로그인 정보 삭제 방법
